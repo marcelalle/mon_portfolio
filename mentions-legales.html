@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions légales | Portfolio ALLE Marcel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .legal-section {
+            padding: 120px 0 80px;
+            min-height: calc(100vh - 300px);
+        }
+        
+        .legal-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 50px;
+            box-shadow: var(--shadow);
+        }
+        
+        .legal-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--light-gray);
+        }
+        
+        .legal-header h1 {
+            margin-bottom: 10px;
+            font-size: 2.8rem;
+        }
+        
+        .legal-subtitle {
+            color: var(--gray);
+            font-size: 1.1rem;
+        }
+        
+        .legal-content h2 {
+            font-size: 1.8rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .legal-content h2:first-child {
+            margin-top: 0;
+        }
+        
+        .legal-content p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .legal-highlight {
+            background-color: rgba(108, 99, 255, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary);
+            margin: 20px 0;
+        }
+        
+        .legal-list {
+            margin: 20px 0;
+            padding-left: 25px;
+        }
+        
+        .legal-list li {
+            margin-bottom: 10px;
+            color: var(--gray);
+        }
+        
+        .legal-footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid var(--light-gray);
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+        
+        .back-to-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 10px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .back-to-home:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+        
+        /* Responsive pour la page mentions légales */
+        @media (max-width: 768px) {
+            .legal-section {
+                padding: 100px 20px 60px;
+            }
+            
+            .legal-container {
+                padding: 30px;
+            }
+            
+            .legal-header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .legal-content h2 {
+                font-size: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .legal-container {
+                padding: 20px;
+            }
+            
+            .legal-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .legal-content h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body data-theme="auto">
+    <!-- Bouton Dark Mode -->
+    <button class="theme-toggle" aria-label="Changer de thème">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">ASM<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#accueil">Accueil</a></li>
+                <li><a href="index.html#profil">Profil</a></li>
+                <li><a href="index.html#competences">Compétences</a></li>
+                <li><a href="index.html#projets">Accès Projets</a></li>
+                <li><a href="index.html#parcours">Parcours</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="mentions-legales.html" class="active">Mentions légales</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Menu mobile">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Section Mentions Légales -->
+    <section class="legal-section">
+        <div class="container">
+            <div class="legal-container">
+                <div class="legal-header" data-scroll>
+                    <h1>Mentions légales</h1>
+                    <p class="legal-subtitle">Informations légales concernant le portfolio de ALLE Marcel</p>
+                </div>
+                
+                <div class="legal-content">
+                    <h2 data-scroll>Éditeur du site</h2>
+                    <p data-scroll-delay="100">
+                        Le présent site est édité par :<br>
+                        <strong>ALLE Marcel</strong><br>
+                        Statut : Particulier – Portfolio personnel<br>
+                        Responsable de la publication : ALLE Marcel
+                    </p>
+
+                    <div class="legal-highlight" data-scroll-delay="150">
+                        <h3>Contact</h3>
+                        <p>
+                            <i class="fas fa-envelope"></i> Email : marcelalle3@gmail.com<br>
+                            <i class="fas fa-phone"></i> Téléphone : +229 01 91 27 19 91
+                        </p>
+                    </div>
+
+                    <h2 data-scroll-delay="200">Hébergement</h2>
+                    <p data-scroll-delay="250">
+                        Le site est hébergé par :<br>
+                        <strong>ByetHost (iFastNet Ltd)</strong><br>
+                        Royaume-Uni<br>
+                        Site web : <a href="https://byethost.com" target="_blank" style="color: var(--primary);">https://byethost.com</a>
+                    </p>
+
+                    <h2 data-scroll-delay="300">Objet du site</h2>
+                    <p data-scroll-delay="350">
+                        Ce site a pour objectif de présenter le portfolio personnel de
+                        <strong>ALLE Marcel</strong>, incluant ses projets, compétences,
+                        réalisations et informations professionnelles dans le domaine
+                        du numérique et de l'informatique.
+                    </p>
+
+                    <h2 data-scroll-delay="400">Propriété intellectuelle</h2>
+                    <p data-scroll-delay="450">
+                        L'ensemble des contenus présents sur ce site (textes, images,
+                        projets, codes, graphismes, logos, vidéos, animations) est la
+                        propriété exclusive de <strong>ALLE Marcel</strong>, sauf mention contraire.
+                    </p>
+                    <p data-scroll-delay="500">
+                        Toute reproduction, représentation ou diffusion, totale ou partielle,
+                        sans autorisation écrite préalable, est strictement interdite.
+                    </p>
+
+                    <h2 data-scroll-delay="550">Données personnelles</h2>
+                    <p data-scroll-delay="600">
+                        Ce site peut collecter des données personnelles uniquement via
+                        un formulaire de contact ou lors d'un échange volontaire.
+                    </p>
+                    <p data-scroll-delay="650">
+                        Les données collectées (nom, adresse e-mail, message) sont utilisées
+                        uniquement pour répondre aux demandes et ne sont jamais cédées
+                        à des tiers.
+                    </p>
+                    <p data-scroll-delay="700">
+                        L'utilisateur dispose d'un droit d'accès, de rectification et de
+                        suppression de ses données en contactant l'éditeur du site.
+                    </p>
+
+                    <h2 data-scroll-delay="750">Cookies</h2>
+                    <p data-scroll-delay="800">
+                        Le site peut utiliser des cookies à des fins de fonctionnement
+                        ou de mesure d'audience. L'utilisateur peut refuser les cookies
+                        via les paramètres de son navigateur.
+                    </p>
+
+                    <h2 data-scroll-delay="850">Responsabilité</h2>
+                    <p data-scroll-delay="900">
+                        Les informations diffusées sur ce site sont fournies à titre indicatif.
+                        <strong>ALLE Marcel</strong> ne saurait être tenu responsable des erreurs,
+                        omissions ou de l'utilisation des informations publiées.
+                    </p>
+
+                    <h2 data-scroll-delay="950">Droit applicable</h2>
+                    <p data-scroll-delay="1000">
+                        Le présent site est soumis aux lois en vigueur.
+                        Tout litige relatif à son utilisation sera soumis aux juridictions compétentes.
+                    </p>
+
+                    <div class="legal-footer" data-scroll-delay="1050">
+                        <p>Dernière mise à jour : janvier 2026</p>
+                        <a href="index.html" class="back-to-home">
+                            <i class="fas fa-arrow-left"></i> Retour à l'accueil
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" data-scroll>
+                    <a href="index.html" class="logo">ASM<span class="dot">.</span></a>
+                    <p>Développeur en formation passionné par les systèmes informatiques et logiciels.</p>
+                </div>
+                
+                <div class="footer-links" data-scroll-delay="100">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html#accueil">Accueil</a></li>
+                        <li><a href="index.html#profil">Profil</a></li>
+                        <li><a href="index.html#competences">Compétences</a></li>
+                        <li><a href="index.html#projets">Accès Projets</a></li>
+                        <li><a href="index.html#parcours">Parcours</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter" data-scroll-delay="200">
+                    <h4>Restons en contact</h4>
+                    <p>Inscrivez-vous pour recevoir des mises à jour sur mes nouveaux projets.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Votre email" id="newsletter-email">
+                        <button type="button" id="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ALLE Marcel. Tous droits réservés.</p>
+                <p>Licence 1 Systèmes Informatiques et Logiciels - Université ESCAE-Bénin</p>
+                <p class="footer-links-small">
+                    <a href="documents/cv_alle_marcel.pdf" download>Télécharger mon CV</a> | 
+                    <a href="index.html#contact">Me contacter</a> | 
+                    <a href="mentions-legales.html">Mentions légales</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Animation au chargement
+        document.addEventListener('DOMContentLoaded', function() {
+            // Activer l'élément actif dans la navigation
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            navLinks.forEach(link => {
+                const linkPage = link.getAttribute('href');
+                if (linkPage === currentPage || 
+                    (currentPage === 'mentions-legales.html' && linkPage.includes('mentions-legales'))) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+            
+            // Animation scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('[data-scroll]').forEach((el) => {
+                observer.observe(el);
+            });
+            
+            // Gestion du menu mobile
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinksContainer = document.querySelector('.nav-links');
+            
+            if (menuToggle && navLinksContainer) {
+                menuToggle.addEventListener('click', function() {
+                    navLinksContainer.classList.toggle('active');
+                    this.setAttribute('aria-expanded', navLinksContainer.classList.contains('active'));
+                });
+                
+                // Fermer le menu en cliquant à l'extérieur
+                document.addEventListener('click', function(event) {
+                    if (!navLinksContainer.contains(event.target) && !menuToggle.contains(event.target)) {
+                        navLinksContainer.classList.remove('active');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ALLE Marcel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="auto">
+    <!-- Bouton Dark Mode -->
+    <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#accueil" class="logo">ASM<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Accès Projets</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="enquete.html">Enquête</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Menu mobile">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <div class="hero-content" data-scroll>
+                <h3 class="hero-subtitle" data-scroll-delay="100">Étudiant en Licence 1</h3>
+                <h1 class="hero-title" data-scroll-delay="200">Systèmes Informatiques & Logiciels</h1>
+                <p class="hero-description" data-scroll-delay="300">
+                    Passionné par le développement logiciel, l'architecture système et les nouvelles technologies. 
+                    Je m'initie actuellement aux bases du développement web, des algorithmes et des systèmes d'exploitation.
+                </p>
+                <div class="hero-buttons" data-scroll-delay="400">
+                    <a href="#projets" class="btn btn-primary">Accéder à mes projets</a>
+                    <a href="#contact" class="btn btn-outline">Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-image" data-scroll>
+                <div class="code-snippet">
+                    <pre><code class="code">// Mon parcours commence ici
+public class Développeur {
+  String nom = "ALLE Marcel";
+  String formation = "Licence 1 SIL";
+  String[] langages = {"JavaScript", "HTML/CSS"};
+  String[] objectifs = {
+    "Maîtriser les algorithmes",
+    "Développer des applications",
+    "Comprendre les systèmes"
+  };
+}</code></pre>
+                </div>
+                <div class="floating-elements">
+                    <div class="floating-element el1"><i class="fab fa-java"></i></div>
+                    <div class="floating-element el2"><i class="fab fa-python"></i></div>
+                    <div class="floating-element el3"><i class="fas fa-database"></i></div>
+                    <div class="floating-element el4"><i class="fas fa-code"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Profil -->
+    <section id="profil" class="section">
+        <div class="container">
+            <h2 data-scroll>Mon Profil</h2>
+            <div class="profil-content">
+                <div class="profil-image" data-scroll>
+                    <div class="image-wrapper">
+                        <img src="ma_photo.png" alt="ALLE Marcel" loading="lazy">
+                    </div>
+                </div>
+                <div class="profil-text" data-scroll-delay="200">
+                    <h3>ALLE Marcel</h3>
+                    <p class="subtitle">Développeur en formation</p>
+                    <p>
+                        Actuellement en première année de Licence Systèmes Informatiques et Logiciels, 
+                        je me forme aux fondamentaux de l'informatique tout en développant mes propres 
+                        projets personnels.
+                    </p>
+                    <p>
+                        Ma formation inclut l'algorithmique, la programmation orientée objet, 
+                        les bases de données, les systèmes d'exploitation et l'initiation au 
+                        développement web.
+                    </p>
+                    <div class="profil-info">
+                        <div class="info-item" data-scroll-delay="100">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Formation</h4>
+                                <p>Licence 1 SIL</p>
+                            </div>
+                        </div>
+                        <div class="info-item" data-scroll-delay="200">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Localisation</h4>
+                                <p>Abomey-Calavi, Bénin</p>
+                            </div>
+                        </div>
+                        <div class="info-item" data-scroll-delay="300">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <h4>Langues</h4>
+                                <p>Français, Idaasha, Fon, Anglais, Chinois</p>
+                            </div>
+                        </div>
+                        <div class="info-item" data-scroll-delay="400">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Centres d'intérêt</h4>
+                                <p>Tech, Jeux vidéo, Musique, Sport</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section section-dark">
+        <div class="container">
+            <h2 data-scroll>Mes Compétences</h2>
+            <div class="competences-grid">
+                <div class="competence-card" data-scroll>
+                    <div class="competence-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>Développement</h3>
+                    <p>Initiation à la programmation avec JavaScript, création de petits projets et résolution de problèmes algorithmiques.</p>
+                    <div class="competence-tags">
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="competence-card" data-scroll-delay="100">
+                    <div class="competence-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>IA</h3>
+                    <p>Maîtrise des outils d'intelligence artificielle appliqués au développement.</p>
+                    <div class="competence-tags">
+                        <span class="tag">LM Studio</span>
+                        <span class="tag">Dyad</span>
+                        <span class="tag">Bolt Diy</span>
+                    </div>
+                </div>
+
+                <div class="competence-card" data-scroll-delay="200">
+                    <div class="competence-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web</h3>
+                    <p>Conception de pages web avec HTML5 et CSS3, initiation à JavaScript et création de sites responsives.</p>
+                    <div class="competence-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </div>
+                
+                <div class="competence-card" data-scroll-delay="300">
+                    <div class="competence-icon">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3>Algorithmes</h3>
+                    <p>Maîrise des concepts fondamentaux de l'algorithmique. Résolution des problèmes complexes..</p>
+                    <div class="competence-tags">
+                        <span class="tag">Analyse de complexité</span>
+                        <span class="tag">Conception</span>
+                        <span class="tag">Programmation</span>
+                        <span class="tag">Résolution de problèmes</span>
+                    </div>
+                </div>
+
+                <div class="competence-card" data-scroll>
+                    <div class="competence-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3>Word * Excel * PowerPoint * Access</h3>
+                    <p>Maîtrise de la création et de la mise en forme. Utilisation avancée pour analyser et traiter des données. Conception de présentations claires et dynamiques avec animations.</p>
+                    <div class="competence-tags">
+                        <span class="tag">Graphiques</span>
+                        <span class="tag">Tableaux croisés</span>
+                        <span class="tag">Traitement de texte</span>
+                        <span class="tag">Animations</span>
+                        <span class="tag">Bases de données</span>
+                        <span class="tag">Requêtes</span>
+                        </div>
+                </div>
+                
+                <div class="competence-card" data-scroll-delay="300">
+                    <div class="competence-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Systèmes</h3>
+                    <p>Compréhension des systèmes d'exploitation et gestion des processus.</p>
+                    <div class="competence-tags">
+                        <span class="tag">Windows</span>
+                        <span class="tag">MacOS</span>
+                    </div>
+                </div>
+
+                <div class="competence-card" data-scroll>
+                    <div class="competence-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Canva</h3>
+                    <p>Canva, un outil puissant pour créer facilement des designs professionnels et créatifs.</p>
+                    <div class="competence-tags">
+                        <span class="tag">Logo</span>
+                        <span class="tag">Affiche</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="progress-section" data-scroll>
+                <h3 class="text-center">Niveau de maîtrise</h3>
+                <div class="progress-grid">
+
+                     <div class="progress-item" data-scroll>
+                        <div class="progress-header">
+                            <span>Algorithme</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%"></div>
+                        </div>
+                    </div>                        
+
+                     <div class="progress-item" data-scroll>
+                        <div class="progress-header">
+                            <span>Programmation C</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item" data-scroll>
+                        <div class="progress-header">
+                            <span>JavaScript</span>
+                            <span>20%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 20%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item" data-scroll-delay="100">
+                        <div class="progress-header">
+                            <span>HTML/CSS</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item" data-scroll-delay="200">
+                        <div class="progress-header">
+                            <span>Word / Excel / PowerPoint</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Accès Projets -->
+    <section id="projets" class="section">
+        <div class="container">
+            <h2 data-scroll>Accès à Mes Projets</h2>
+            <div class="projects-access-container" data-scroll>
+                <div class="access-card"> 
+                    <p>Cette section contient tous mes projets personnels, documents professionnels et réalisations. Pour y accéder, veuillez entrer le mot de passe fourni.</p>
+                    
+                    <div class="password-form">
+                        <div class="form-group">
+                            <input type="password" id="main-password" placeholder="Entrez le mot de passe" autocomplete="off">
+                            <button id="access-btn" class="btn btn-primary">
+                                <i class="fas fa-unlock"></i> Accéder aux projets
+                            </button>
+                        </div>
+                        <div id="password-error" class="form-message error" style="display: none;">
+                            <i class="fas fa-exclamation-circle"></i> Mot de passe incorrect
+                        </div>
+                        <div class="access-info">
+                            <p><i class="fas fa-info-circle"></i> Le mot de passe vous a été communiqué personnellement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Parcours -->
+    <section id="parcours" class="section section-dark">
+        <div class="container">
+            <h2 data-scroll>Mon Parcours</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-scroll>
+                    <div class="timeline-date">2025 - 2026</div>
+                    <div class="timeline-content">
+                        <h3>Licence 1 - Systèmes Informatiques et Logiciels</h3>
+                        <p class="timeline-subtitle">Université ESCAE-Bénin</p>
+                        <p>Formation aux fondamentaux de l'informatique : algorithmique, programmation orientée objet, architecture des ordinateurs, systèmes d'exploitation, bases de données et mathématiques pour l'informatique.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-scroll-delay="100">
+                    <div class="timeline-date">2024 - 2025</div>
+                    <div class="timeline-content">
+                        <h3>Baccalauréat Scientifique</h3>
+                        <p class="timeline-subtitle">Collège d'enseignement général 2 Abomey-Calavi</p>
+                        <p>Obtention du baccalauréat scientifique avec mention. Développement de la rigueur scientifique et analytique.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-scroll-delay="200">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <h3>Auto-formation en développement web</h3>
+                        <p class="timeline-subtitle">Apprentissage en ligne</p>
+                        <p>Apprentissage autonome du HTML, CSS et JavaScript via des plateformes en ligne (OpenClassrooms, Youtube etc..). Création de sites web personnels et projets pratiques.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="objectifs">
+                <h3 class="text-center" data-scroll>Objectifs académiques</h3>
+                <div class="objectifs-grid">
+                    <div class="objectif-card" data-scroll>
+                        <div class="objectif-number">01</div>
+                        <h4>Licence 2 SIL</h4>
+                        <p>Poursuivre en Licence 2 pour approfondir mes connaissances en développement et systèmes.</p>
+                    </div>
+                    
+                    <div class="objectif-card" data-scroll-delay="100">
+                        <div class="objectif-number">02</div>
+                        <h4>Stage en entreprise</h4>
+                        <p>Effectuer un stage de fin d'année pour appliquer mes compétences en milieu professionnel.</p>
+                    </div>
+                    
+                    <div class="objectif-card" data-scroll-delay="200">
+                        <div class="objectif-number">03</div>
+                        <h4>Projets avancés</h4>
+                        <p>Développer une application mobile ou un projet web plus complexe avec base de données.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 data-scroll>Contactez-moi</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-scroll>
+                    <h3>Travaillons ensemble</h3>
+                    <p>Je suis ouvert aux opportunités de stage, aux projets collaboratifs ou simplement à discuter de développement et de technologie.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item" data-scroll-delay="100">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>marcelalle3@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item" data-scroll-delay="200">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+229 01 91 27 19 91</p>
+                                <p>+229 01 47 67 43 78</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item" data-scroll-delay="300">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Localisation</h4>
+                                <p>Abomey-Calavi, Bénin</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item" data-scroll-delay="400">
+                            <i class="fas fa-file-download"></i>
+                            <div>
+                                <h4>CV à télécharger</h4>
+                                <a href="documents/cv_alle_marcel.pdf" download class="cv-link">
+                                    Télécharger mon CV <i class="fas fa-download"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@maxdubuzz_officiel" class="social-link" target="_blank" data-scroll-delay="100">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/exemple" class="social-link" target="_blank" data-scroll-delay="200">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://wa.me/2290191271991" class="social-link" target="_blank" data-scroll-delay="300">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.facebook.com/alle.sourou.marcel" class="social-link" target="_blank" data-scroll-delay="400">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form" data-scroll-delay="200">
+                    <form action="https://formspree.io/f/myzrparz" method="POST" id="form-contact">
+                        <input type="hidden" name="_subject" value="Nouveau message depuis Portfolio ASM">
+                        <input type="hidden" name="_replyto" value="marcelalle3@gmail.com">
+                        
+                        <div class="form-group" data-scroll>
+                            <input type="text" name="nom" placeholder="Votre nom" required>
+                        </div>
+                        
+                        <div class="form-group" data-scroll-delay="50">
+                            <input type="email" name="email" placeholder="Votre email" required>
+                        </div>
+                        
+                        <div class="form-group" data-scroll-delay="100">
+                            <input type="text" name="sujet" placeholder="Sujet" required>
+                        </div>
+                        
+                        <div class="form-group" data-scroll-delay="150">
+                            <textarea name="message" placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block" id="submit-btn" data-scroll-delay="200">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                        
+                        <div id="form-message" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" data-scroll>
+                    <a href="#" class="logo">ASM<span class="dot">.</span></a>
+                    <p>Développeur en formation passionné par les systèmes informatiques et logiciels.</p>
+                </div>
+                
+                <div class="footer-links" data-scroll-delay="100">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#profil">Profil</a></li>
+                        <li><a href="#competences">Compétences</a></li>
+                        <li><a href="#projets">Accès Projets</a></li>
+                        <li><a href="#parcours">Parcours</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter" data-scroll-delay="200">
+                    <h4>Restons en contact</h4>
+                    <p>Inscrivez-vous pour recevoir des mises à jour sur mes nouveaux projets.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Votre email" id="newsletter-email">
+                        <button type="button" id="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ALLE Marcel. Tous droits réservés.</p>
+                <p>Licence 1 Systèmes Informatiques et Logiciels - Université ESCAE-Bénin</p>
+                <p class="footer-links-small">
+                    <a href="documents/cv_alle_marcel.pdf" download>Télécharger mon CV</a> | 
+                    <a href="#contact">Me contacter</a> | 
+                    <a href="mentions-legales.html">Mentions légales</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Gestion mot de passe projets
+        document.getElementById('access-btn').addEventListener('click', function() {
+            const password = document.getElementById('main-password').value;
+            const errorDiv = document.getElementById('password-error');
+            const correctPassword = "marcelalle@2026";
+            
+            if (password === correctPassword) {
+                sessionStorage.setItem('projets_authenticated', 'true');
+                window.location.href = 'projets.html';
+            } else {
+                errorDiv.style.display = 'block';
+                document.getElementById('main-password').value = '';
+                document.getElementById('main-password').focus();
+                
+                setTimeout(() => {
+                    errorDiv.style.display = 'none';
+                }, 3000);
+            }
+        });
+        
+        document.getElementById('main-password').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                document.getElementById('access-btn').click();
+            }
+        });
+    </script>
+</body>
+</html>

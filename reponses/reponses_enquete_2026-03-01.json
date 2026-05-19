@@ -1,0 +1,51 @@
+[
+    {
+        "nom": "ATTOLOU Kenethe",
+        "age": "18-25",
+        "sexe": "Féminin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Sèdomey, Abomey-Calavi",
+        "profession": "Sans emploi",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Éducation",
+        "depense_lourde_2": "Santé",
+        "depense_lourde_3": "Alimentation",
+        "defis_quotidiens": [
+            "Routes",
+            "Éducation"
+        ],
+        "services_manquants": [
+            "Eau",
+            "Internet",
+            "Électricité",
+            "Loisirs"
+        ],
+        "lieux_achat": "Boutique",
+        "produits_utilises": "Alimentation",
+        "produits_moins_cher": [
+            "Alimentation",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": [
+            "Formation pro",
+            "Déchets"
+        ],
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Artisanat",
+        "secteur_opportunite_2": "Commerce",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation"
+        ],
+        "date_soumission": "2026-03-01 08:59:34",
+        "id_reponse": "RESP_1772373572855_bznu1okyd",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) SamsungBrowser\/29.0 Chrome\/136.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-TG",
+        "screen_size": "384x832",
+        "ip_address": "41.216.54.163"
+    }
+]

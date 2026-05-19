@@ -1,0 +1,1089 @@
+[
+    {
+        "nom": "DEDJI",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "OKEDAMAN",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Transferts",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Transport",
+        "depense_lourde_2": "Alimentation",
+        "depense_lourde_3": "Éducation",
+        "defis_quotidiens": [
+            "Routes",
+            "Assainissement"
+        ],
+        "services_manquants": [
+            "Eau",
+            "Transport",
+            "Loisirs"
+        ],
+        "lieux_achat": "Boutique",
+        "produits_utilises": "Transport",
+        "produits_moins_cher": "Transport",
+        "changement_priorite": "Assainissement",
+        "nouveaux_services": [
+            "Crédit",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "Moins de 2000 FCFA",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "Élevage",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation"
+        ],
+        "idees_projets": "Pas d'idée",
+        "date_soumission": "2026-02-25 05:49:05",
+        "id_reponse": "RESP_1772016545196_p43e0ym7m",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x820",
+        "ip_address": "41.79.217.110"
+    },
+    {
+        "nom": "Jean",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Calavi tankpè",
+        "profession": "Commerçant",
+        "niveau_education": "Secondaire",
+        "sources_revenus": [
+            "Commerce",
+            "Agriculture"
+        ],
+        "revenu_mensuel": "50 000 - 100 000 FCFA",
+        "depense_lourde_1": "Logement",
+        "depense_lourde_2": "Transport",
+        "depense_lourde_3": "Alimentation",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Électricité",
+            "Routes",
+            "Santé"
+        ],
+        "services_manquants": [
+            "Banque",
+            "Santé",
+            "Eau",
+            "Électricité",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Boutique",
+            "Supermarché",
+            "Vendeur ambulant",
+            "Coopérative"
+        ],
+        "produits_utilises": [
+            "Habillement",
+            "Éducation",
+            "Santé"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Eau",
+            "Logement",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Routes",
+        "nouveaux_services": [
+            "Marché nocturne",
+            "Formation pro",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "Moins de 2000 FCFA",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "Élevage",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation",
+            "Marché"
+        ],
+        "date_soumission": "2026-02-25 06:04:37",
+        "id_reponse": "RESP_1772017477542_jj7b1otfb",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/143.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "197.234.221.91"
+    },
+    {
+        "nom": "KEDOWIDE Minerve",
+        "age": "18-25",
+        "sexe": "Féminin",
+        "situation_familiale": "En couple",
+        "quartier": "Golo Djigbe\/ Abomey Calavi",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Alimentation",
+        "depense_lourde_2": "Santé",
+        "depense_lourde_3": "Eau\/Électricité",
+        "defis_quotidiens": "Accès à l'eau",
+        "services_manquants": [
+            "Santé",
+            "École",
+            "Électricité"
+        ],
+        "lieux_achat": [
+            "Boutique",
+            "Vendeur ambulant"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Santé"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Eau"
+        ],
+        "changement_priorite": "Assainissement",
+        "nouveaux_services": "Formation pro",
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Commerce",
+        "secteur_opportunite_2": "Agriculture",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Insécurité"
+        ],
+        "date_soumission": "2026-02-25 12:30:32",
+        "id_reponse": "RESP_1772040631937_utpdvx3cq",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "41.85.162.53"
+    },
+    {
+        "nom": "GNITASSOU Séra",
+        "age": "18-25",
+        "sexe": "Féminin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Aïtchédji",
+        "profession": "Étudiant",
+        "niveau_education": "Bac",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "50 000 - 100 000 FCFA",
+        "depense_lourde_1": "Éducation",
+        "depense_lourde_2": "Communication",
+        "depense_lourde_3": "Habillement",
+        "defis_quotidiens": [
+            "Électricité",
+            "Routes",
+            "Emploi"
+        ],
+        "services_manquants": [
+            "Marché",
+            "École",
+            "Eau",
+            "Électricité"
+        ],
+        "lieux_achat": [
+            "Boutique",
+            "Vendeur ambulant",
+            "Internet"
+        ],
+        "produits_utilises": [
+            "Habillement",
+            "Télécom",
+            "Soins"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Internet"
+        ],
+        "changement_priorite": "Numérique",
+        "nouveaux_services": [
+            "Formation pro",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "Moins de 2000 FCFA",
+        "secteur_opportunite_1": "Santé",
+        "secteur_opportunite_2": "Numérique",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation",
+            "Procédures administratives",
+            "Marché",
+            "Concurrence",
+            "Insécurité"
+        ],
+        "idees_projets": "Non ces besoins sont déjà relevés",
+        "date_soumission": "2026-02-25 13:20:27",
+        "id_reponse": "RESP_1772043626882_yz7f6rodi",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "41.79.219.214"
+    },
+    {
+        "nom": "AGO Sylvie",
+        "age": "36-45",
+        "sexe": "Féminin",
+        "situation_familiale": "En couple",
+        "quartier": "Golo Djigbe\/ Calavi",
+        "profession": "Artisan",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "50 000 - 100 000 FCFA",
+        "depense_lourde_1": "Alimentation",
+        "depense_lourde_2": "Santé",
+        "depense_lourde_3": "Habillement",
+        "defis_quotidiens": [
+            "Électricité",
+            "Routes",
+            "Insécurité",
+            "Santé",
+            "Emploi"
+        ],
+        "services_manquants": [
+            "Marché",
+            "Banque",
+            "Santé",
+            "Transport",
+            "Internet",
+            "Électricité",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Boutique",
+            "Vendeur ambulant"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Habillement",
+            "Télécom",
+            "Soins",
+            "Éducation"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Éducation",
+        "nouveaux_services": [
+            "Marché nocturne",
+            "Formation pro",
+            "Déchets",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "2000 - 5000 FCFA",
+        "secteur_opportunite_1": "Élevage",
+        "secteur_opportunite_2": "Agriculture",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation",
+            "Marché",
+            "Insécurité",
+            "Infrastructures"
+        ],
+        "idees_projets": "Oui, tout à fait",
+        "date_soumission": "2026-02-25 13:20:46",
+        "id_reponse": "RESP_1772043646270_eerycytqc",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "41.85.162.53"
+    },
+    {
+        "nom": "KEDOWIDE Eliée",
+        "age": "60+",
+        "sexe": "Masculin",
+        "situation_familiale": "Marié(e)",
+        "quartier": "Golo Djigbe\/ Calavi",
+        "profession": "Retraité",
+        "niveau_education": "Secondaire",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "Plus de 500 000 FCFA",
+        "depense_lourde_1": "Alimentation",
+        "depense_lourde_2": "Communication",
+        "depense_lourde_3": "Eau\/Électricité",
+        "defis_quotidiens": [
+            "Électricité",
+            "Routes",
+            "Insécurité",
+            "Santé",
+            "Éducation",
+            "Transport",
+            "Assainissement"
+        ],
+        "services_manquants": [
+            "Marché",
+            "Banque",
+            "Santé",
+            "École",
+            "Eau",
+            "Transport",
+            "Internet",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Boutique",
+            "Vendeur ambulant",
+            "Internet"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Santé"
+        ],
+        "produits_moins_cher": "Eau",
+        "changement_priorite": "Assainissement",
+        "nouveaux_services": [
+            "Formation pro",
+            "Déchets",
+            "Sport"
+        ],
+        "pret_a_payer": "Non",
+        "secteur_opportunite_1": "Élevage",
+        "secteur_opportunite_2": "Agriculture",
+        "obstacles_entrepreneuriat": "Fiscalité",
+        "idees_projets": "Oui tout à fait,la création des centres de santé",
+        "date_soumission": "2026-02-25 13:49:43",
+        "id_reponse": "RESP_1772045383117_819b3v0sh",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "41.85.162.53"
+    },
+    {
+        "nom": "McJensen AHAMIDE",
+        "age": "26-35",
+        "sexe": "Masculin",
+        "situation_familiale": "En couple",
+        "quartier": "Aitchedji\/Calavi",
+        "profession": "Privé",
+        "niveau_education": "Formation pro",
+        "sources_revenus": "Prestations",
+        "revenu_mensuel": "200 000 - 300 000 FCFA",
+        "depense_lourde_1": "Logement",
+        "depense_lourde_2": "Santé",
+        "depense_lourde_3": "Éducation",
+        "defis_quotidiens": [
+            "Routes",
+            "Insécurité",
+            "Santé",
+            "Éducation",
+            "Assainissement"
+        ],
+        "services_manquants": "Autre",
+        "lieux_achat": [
+            "Boutique",
+            "Supermarché",
+            "Coopérative"
+        ],
+        "produits_utilises": [
+            "Transport",
+            "Télécom",
+            "Éducation",
+            "Santé"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Transport",
+            "Internet",
+            "Logement",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": [
+            "Transport public",
+            "Marché nocturne",
+            "Internet",
+            "Sport"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "10 000 - 20 000 FCFA",
+        "secteur_opportunite_1": "Éducation",
+        "secteur_opportunite_2": "BTP",
+        "obstacles_entrepreneuriat": [
+            "Manque de formation",
+            "Marché",
+            "Insécurité"
+        ],
+        "idees_projets": "La création de la main d'œuvre .. entretien et la gestion de l'environnement.. assistante à l'éducation au plus démunis.",
+        "services_manquants_details": "Terrain sportif",
+        "date_soumission": "2026-02-25 13:56:20",
+        "id_reponse": "RESP_1772045779276_22fdzrfr5",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "197.234.221.191"
+    },
+    {
+        "nom": "AKOSSIN Espérant",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Tankpè",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Transport",
+        "depense_lourde_2": "Alimentation",
+        "depense_lourde_3": "Habillement",
+        "defis_quotidiens": "Transport",
+        "services_manquants": "Marché",
+        "lieux_achat": "Marché",
+        "produits_utilises": "Alimentation",
+        "produits_moins_cher": "Alimentation",
+        "changement_priorite": "Emploi",
+        "nouveaux_services": [
+            "Transport public",
+            "Internet"
+        ],
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Élevage",
+        "secteur_opportunite_2": "Santé",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Concurrence"
+        ],
+        "date_soumission": "2026-02-25 14:07:41",
+        "id_reponse": "RESP_1772046461481_yf2z3y9dl",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "137.255.61.219"
+    },
+    {
+        "nom": "LOKO",
+        "age": "18-25",
+        "sexe": "Féminin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Ouèssè",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": [
+            "Salaire",
+            "Commerce",
+            "Agriculture",
+            "Pêche",
+            "Artisanat",
+            "Prestations",
+            "Transferts",
+            "Rentes",
+            "Autre"
+        ],
+        "revenu_mensuel": "Plus de 500 000 FCFA",
+        "depense_lourde_1": "Éducation",
+        "depense_lourde_2": "Eau\/Électricité",
+        "depense_lourde_3": "Communication",
+        "defis_quotidiens": "Accès à l'eau",
+        "services_manquants": [
+            "Banque",
+            "École",
+            "Internet",
+            "Électricité"
+        ],
+        "lieux_achat": "Boutique",
+        "produits_utilises": [
+            "Éducation",
+            "Loisirs"
+        ],
+        "produits_moins_cher": [
+            "Électricité",
+            "Eau",
+            "Internet",
+            "Éducation"
+        ],
+        "changement_priorite": "Eau",
+        "nouveaux_services": [
+            "Formation pro",
+            "Crédit",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "Éducation",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation",
+            "Marché",
+            "Infrastructures"
+        ],
+        "date_soumission": "2026-02-25 14:15:14",
+        "id_reponse": "RESP_1772046913873_27u0amyrr",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "393x886",
+        "ip_address": "197.234.223.221"
+    },
+    {
+        "nom": "AGBANGLO Noël",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Alegleta",
+        "profession": "Étudiant",
+        "niveau_education": "Bac",
+        "sources_revenus": "Transferts",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Transport",
+        "depense_lourde_2": "Logement",
+        "depense_lourde_3": "Communication",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Électricité"
+        ],
+        "services_manquants": [
+            "Internet",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Boutique",
+            "Supermarché"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Habillement",
+            "Transport"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Eau",
+            "Transport",
+            "Internet",
+            "Logement",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": "Sport",
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "BTP",
+        "secteur_opportunite_2": "Santé",
+        "obstacles_entrepreneuriat": "Manque de financement",
+        "date_soumission": "2026-02-25 14:24:27",
+        "id_reponse": "RESP_1772047464823_ic8pk0okl",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "41.79.217.113"
+    },
+    {
+        "nom": "LOKO",
+        "age": "18-25",
+        "sexe": "Féminin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Ouèssè",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Agriculture",
+        "revenu_mensuel": "50 000 - 100 000 FCFA",
+        "depense_lourde_1": "Éducation",
+        "depense_lourde_2": "Communication",
+        "depense_lourde_3": "Loisirs",
+        "defis_quotidiens": [
+            "Électricité",
+            "Insécurité",
+            "Éducation"
+        ],
+        "services_manquants": [
+            "Marché",
+            "Banque",
+            "Santé",
+            "Eau",
+            "Internet",
+            "Électricité"
+        ],
+        "lieux_achat": [
+            "Boutique",
+            "Internet"
+        ],
+        "produits_utilises": [
+            "Télécom",
+            "Éducation"
+        ],
+        "produits_moins_cher": [
+            "Électricité",
+            "Eau",
+            "Internet",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Routes",
+        "nouveaux_services": [
+            "Marché nocturne",
+            "Formation pro",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "Éducation",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation",
+            "Insécurité",
+            "Infrastructures"
+        ],
+        "date_soumission": "2026-02-25 14:47:11",
+        "id_reponse": "RESP_1772048831333_7dfq1q6f1",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "393x886",
+        "ip_address": "197.234.223.221"
+    },
+    {
+        "nom": "Toly S.A. junior",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "En couple",
+        "quartier": "GLO Doto",
+        "profession": "Autre",
+        "niveau_education": "Secondaire",
+        "sources_revenus": "Autre",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Transport",
+        "depense_lourde_2": "Habillement",
+        "depense_lourde_3": "Alimentation",
+        "defis_quotidiens": "Routes",
+        "services_manquants": [
+            "École",
+            "Autre"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Boutique"
+        ],
+        "produits_utilises": [
+            "Habillement",
+            "Télécom"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Internet"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": "Internet",
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "10 000 - 20 000 FCFA",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "BTP",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Autre"
+        ],
+        "idees_projets": "Vente de produits cosmétiques, prêt à porter dans ma localité",
+        "profession_details": "En formation en électricité bâtiment",
+        "sources_revenus_details": "Petit job",
+        "date_soumission": "2026-02-25 15:12:03",
+        "id_reponse": "RESP_1772050320832_kbwvg6uqf",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x820",
+        "ip_address": "197.234.223.216"
+    },
+    {
+        "nom": "ZANNOU",
+        "age": "18-25",
+        "sexe": "Féminin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Alpha\/Abomey calavi",
+        "profession": "Étudiant",
+        "niveau_education": "Bac",
+        "sources_revenus": "Transferts",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Transport",
+        "depense_lourde_2": "Autre",
+        "depense_lourde_3": "Alimentation",
+        "depense_autre": "Les documents et policies",
+        "lieux_achat": [
+            "Marché",
+            "Boutique",
+            "Supermarché"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Transport",
+            "Télécom",
+            "Soins",
+            "Éducation"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Eau",
+            "Transport",
+            "Internet",
+            "Logement",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Eau",
+        "nouveaux_services": [
+            "Formation pro",
+            "Crédit"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "Élevage",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation",
+            "Marché",
+            "Concurrence",
+            "Infrastructures"
+        ],
+        "idees_projets": "Comme besoins spécifique nous souhaiterions que les voies en chantier puissent être achevé car la poussiere nous rend malade , aussi voudrait on que ces nouvelles voies une fois achévé soit sécurité car sur Notre Carrefour toutes les semaines on compte le nombre d'accident. Voila .",
+        "date_soumission": "2026-02-25 15:51:38",
+        "id_reponse": "RESP_1772052695351_6jrnalwq3",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/132.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "412x823",
+        "ip_address": "41.216.54.194"
+    },
+    {
+        "nom": "DJODJOUWIN I. Estelle",
+        "age": "26-35",
+        "sexe": "Féminin",
+        "situation_familiale": "Marié(e)",
+        "quartier": "kilibo",
+        "profession": "Privé",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Prestations",
+        "revenu_mensuel": "100 000 - 200 000 FCFA",
+        "depense_lourde_1": "Alimentation",
+        "depense_lourde_2": "Logement",
+        "depense_lourde_3": "Communication",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Routes",
+            "Insécurité"
+        ],
+        "services_manquants": [
+            "Marché",
+            "Banque",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Boutique"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Transport",
+            "Télécom"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Eau",
+            "Internet",
+            "Logement"
+        ],
+        "changement_priorite": "Eau",
+        "nouveaux_services": "Crèche",
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "Moins de 2000 FCFA",
+        "secteur_opportunite_1": "Commerce",
+        "secteur_opportunite_2": "Artisanat",
+        "obstacles_entrepreneuriat": [
+            "Manque de formation",
+            "Procédures administratives"
+        ],
+        "idees_projets": "creation d'un restorant moderne dans ma localité",
+        "date_soumission": "2026-02-25 16:43:40",
+        "id_reponse": "RESP_1772055818928_0sq7p0x4o",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-BJ",
+        "screen_size": "360x806",
+        "ip_address": "156.0.212.57"
+    },
+    {
+        "nom": "DADEGNON Akodéou Thierry",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Parakou",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": [
+            "Agriculture",
+            "Transferts",
+            "Autre"
+        ],
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Logement",
+        "depense_lourde_2": "Communication",
+        "depense_lourde_3": "Alimentation",
+        "defis_quotidiens": "Emploi",
+        "services_manquants": "Loisirs",
+        "lieux_achat": [
+            "Marché",
+            "Boutique"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Habillement"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Logement"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": "Internet",
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "Numérique",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Procédures administratives"
+        ],
+        "idees_projets": "Pas encore",
+        "date_soumission": "2026-02-25 17:20:12",
+        "id_reponse": "RESP_1772058012748_iqkoujm9i",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x820",
+        "ip_address": "41.85.162.182"
+    },
+    {
+        "nom": "ADJOVI Géraldo",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Savalou",
+        "profession": "Commerçant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": [
+            "Commerce",
+            "Prestations"
+        ],
+        "revenu_mensuel": "50 000 - 100 000 FCFA",
+        "depense_lourde_1": "Alimentation",
+        "depense_lourde_2": "Transport",
+        "depense_lourde_3": "Communication",
+        "defis_quotidiens": "Emploi",
+        "services_manquants": [
+            "Marché",
+            "École",
+            "Eau"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Boutique",
+            "Supermarché"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Transport",
+            "Télécom"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Internet",
+            "Santé"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": "Formation pro",
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Numérique",
+        "secteur_opportunite_2": "Éducation",
+        "obstacles_entrepreneuriat": "Manque de financement",
+        "date_soumission": "2026-02-25 17:25:04",
+        "id_reponse": "RESP_1772058299980_0kdskt06q",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x812",
+        "ip_address": "197.234.221.129"
+    },
+    {
+        "nom": "DADEGNON Akodéou Thierry",
+        "age": "0-17",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Parakou",
+        "profession": "Agriculteur",
+        "niveau_education": "Supérieur",
+        "sources_revenus": [
+            "Commerce",
+            "Agriculture",
+            "Transferts"
+        ],
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Alimentation",
+        "depense_lourde_2": "Logement",
+        "depense_lourde_3": "Communication",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Électricité"
+        ],
+        "services_manquants": [
+            "Marché",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Vendeur ambulant"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Habillement"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Transport",
+            "Internet"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": [
+            "Formation pro",
+            "Crédit",
+            "Sport"
+        ],
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Agriculture",
+        "secteur_opportunite_2": "Numérique",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Procédures administratives",
+            "Fiscalité"
+        ],
+        "idees_projets": "C'est bon.",
+        "date_soumission": "2026-02-25 17:31:00",
+        "id_reponse": "RESP_1772058660469_fxnhev6zf",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x820",
+        "ip_address": "41.85.162.182"
+    },
+    {
+        "nom": "AKOHA Mickaël",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Ouesse",
+        "profession": "Commerçant",
+        "niveau_education": "Secondaire",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "50 000 - 100 000 FCFA",
+        "depense_lourde_1": "Transport",
+        "depense_lourde_2": "Communication",
+        "depense_lourde_3": "Logement",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Routes",
+            "Emploi",
+            "Transport"
+        ],
+        "services_manquants": [
+            "Marché",
+            "École",
+            "Eau",
+            "Loisirs"
+        ],
+        "lieux_achat": "Supermarché",
+        "produits_utilises": [
+            "Alimentation",
+            "Habillement",
+            "Transport",
+            "Télécom"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Eau",
+            "Transport",
+            "Logement",
+            "Santé"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": [
+            "Formation pro",
+            "Déchets",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "2000 - 5000 FCFA",
+        "secteur_opportunite_1": "Commerce",
+        "secteur_opportunite_2": "Éducation",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Marché",
+            "Concurrence"
+        ],
+        "date_soumission": "2026-02-25 17:47:16",
+        "id_reponse": "RESP_1772059630567_6en23s4vr",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/144.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "393x886",
+        "ip_address": "41.85.162.158"
+    },
+    {
+        "nom": "TCHEDJI FIDÈLE",
+        "age": "26-35",
+        "sexe": "Masculin",
+        "situation_familiale": "Marié(e)",
+        "quartier": "Malanville",
+        "profession": "Commerçant",
+        "niveau_education": "Bac",
+        "sources_revenus": "Commerce",
+        "revenu_mensuel": "Plus de 500 000 FCFA",
+        "depense_lourde_1": "Communication",
+        "depense_lourde_2": "Communication",
+        "depense_lourde_3": "Communication",
+        "defis_quotidiens": [
+            "Électricité",
+            "Insécurité",
+            "Emploi"
+        ],
+        "services_manquants": [
+            "École",
+            "Internet",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Supermarché"
+        ],
+        "produits_utilises": [
+            "Habillement",
+            "Transport",
+            "Télécom",
+            "Santé"
+        ],
+        "produits_moins_cher": [
+            "Eau",
+            "Internet",
+            "Éducation"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": [
+            "Marché nocturne",
+            "Déchets",
+            "Internet"
+        ],
+        "pret_a_payer": "Non",
+        "secteur_opportunite_1": "Pêche",
+        "secteur_opportunite_2": "BTP",
+        "obstacles_entrepreneuriat": [
+            "Procédures administratives",
+            "Infrastructures"
+        ],
+        "date_soumission": "2026-02-25 18:03:31",
+        "id_reponse": "RESP_1772060609054_fpma9c04o",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/143.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x806",
+        "ip_address": "41.216.54.11"
+    }
+]

@@ -1,0 +1,66 @@
+[
+    {
+        "nom": "ELEGBEDE Esther",
+        "age": "18-25",
+        "sexe": "Féminin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Bidosèsi\/Calavi",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": [
+            "Commerce",
+            "Transferts"
+        ],
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Éducation",
+        "depense_lourde_2": "Logement",
+        "depense_lourde_3": "Alimentation",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Assainissement"
+        ],
+        "lieux_achat": [
+            "Boutique",
+            "Vendeur ambulant"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Habillement",
+            "Télécom",
+            "Éducation"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Eau",
+            "Transport",
+            "Internet",
+            "Logement",
+            "Santé",
+            "Éducation"
+        ],
+        "changement_priorite": "Assainissement",
+        "nouveaux_services": [
+            "Transport public",
+            "Formation pro",
+            "Crédit",
+            "Déchets",
+            "Internet"
+        ],
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Éducation",
+        "secteur_opportunite_2": "Numérique",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Manque de formation",
+            "Infrastructures"
+        ],
+        "idees_projets": "Assurer l'accès à l'eau potable par la population et assurer l'assaisonnement des milieux de vie.",
+        "date_soumission": "2026-02-28 02:43:44",
+        "id_reponse": "RESP_1772264613067_904pf9evf",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "412x915",
+        "ip_address": "156.0.212.134"
+    }
+]

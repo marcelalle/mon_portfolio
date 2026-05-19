@@ -1,0 +1,113 @@
+[
+    {
+        "nom": "Yaya",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Zogbadjè",
+        "profession": "Étudiant",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Autre",
+        "revenu_mensuel": "100 000 - 200 000 FCFA",
+        "depense_lourde_1": "Alimentation",
+        "depense_lourde_2": "Alimentation",
+        "depense_lourde_3": "Autre",
+        "defis_quotidiens": [
+            "Emploi",
+            "Autre"
+        ],
+        "services_manquants": [
+            "École",
+            "Autre"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Vendeur ambulant"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Loisirs"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Autre"
+        ],
+        "changement_priorite": "Emploi",
+        "nouveaux_services": "Formation pro",
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "5000 - 10 000 FCFA",
+        "secteur_opportunite_1": "Élevage",
+        "secteur_opportunite_2": "Énergie",
+        "obstacles_entrepreneuriat": [
+            "Manque de financement",
+            "Concurrence",
+            "Infrastructures"
+        ],
+        "idees_projets": "J'aurais besoin des centres de formation professionnelle",
+        "date_soumission": "2026-02-27 05:50:05",
+        "id_reponse": "RESP_1772189402239_6p9fjq15r",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x800",
+        "ip_address": "196.192.31.52"
+    },
+    {
+        "nom": "HOUNSAVI José",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "Houehoun, Cotonou",
+        "profession": "Étudiant",
+        "niveau_education": "Bac",
+        "revenu_mensuel": "Moins de 50 000 FCFA",
+        "depense_lourde_1": "Transport",
+        "depense_lourde_2": "Santé",
+        "depense_lourde_3": "Alimentation",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Transport"
+        ],
+        "services_manquants": [
+            "Eau",
+            "Internet",
+            "Loisirs"
+        ],
+        "lieux_achat": [
+            "Marché",
+            "Vendeur ambulant"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Télécom",
+            "Éducation",
+            "Santé"
+        ],
+        "produits_moins_cher": [
+            "Alimentation",
+            "Électricité",
+            "Eau",
+            "Transport",
+            "Santé"
+        ],
+        "changement_priorite": "Eau",
+        "nouveaux_services": [
+            "Transport public",
+            "Formation pro",
+            "Internet"
+        ],
+        "pret_a_payer": "Ça dépend",
+        "montant_preparation": "Moins de 2000 FCFA",
+        "secteur_opportunite_1": "Énergie",
+        "secteur_opportunite_2": "BTP",
+        "obstacles_entrepreneuriat": [
+            "Manque de formation",
+            "Procédures administratives"
+        ],
+        "date_soumission": "2026-02-27 18:51:42",
+        "id_reponse": "RESP_1772236301353_a749u3hta",
+        "user_agent": "Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/140.0.0.0 Mobile Safari\/537.36",
+        "language": "fr-FR",
+        "screen_size": "360x806",
+        "ip_address": "41.85.162.234"
+    }
+]

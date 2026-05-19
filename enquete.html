@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquête socio-économique | ASM - ESCAE-BÉNIN</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Style unique pour l'enquête -->
+    <link rel="stylesheet" href="enquete.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+</head>
+<body>
+    <!-- Bouton Dark Mode 
+    <button class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>-->
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">ASM<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#accueil">Accueil</a></li>
+                <li><a href="index.html#profil">Profil</a></li>
+                <li><a href="index.html#competences">Compétences</a></li>
+                <li><a href="index.html#projets">Accès Projets</a></li>
+                <li><a href="index.html#parcours">Parcours</a></li>
+                <li><a href="enquete.html" class="active">Enquête</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Menu mobile">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Section Enquête -->
+    <section class="survey-section">
+        <div class="container">
+            <h1 data-scroll>Enquête socio-économique <span class="highlight">ESCAE-BÉNIN</span></h1>
+            <p data-scroll-delay="100">Veuillez remplir ce formulaire pour contribuer à la recherche. Toutes les informations restent confidentielles et anonymes.</p>
+
+            <form id="survey-form" data-scroll-delay="200">
+                <!-- 1. PROFIL DU RÉPONDANT -->
+                <fieldset>
+                    <legend><i class="fas fa-user-circle"></i> Profil du répondant</legend>
+                    <div class="form-group">
+                        <label for="nom">Votre Nom <span style="color: var(--primary);">*</span></label>
+                        <input type="text" id="nom" name="nom" placeholder="Ex: ALLE Marcel" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Âge <span style="color: var(--primary);">*</span></label>
+                        <select id="age" name="age" required>
+                            <option value="" disabled selected>-- Sélectionnez votre tranche d'âge --</option>
+                            <option value="0-17">Moins de 18 ans</option>
+                            <option value="18-25">18 - 25 ans</option>
+                            <option value="26-35">26 - 35 ans</option>
+                            <option value="36-45">36 - 45 ans</option>
+                            <option value="46-60">46 - 60 ans</option>
+                            <option value="60+">Plus de 60 ans</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Sexe <span style="color: var(--primary);">*</span></label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="sexe" value="Masculin" required> Masculin</label>
+                            <label><input type="radio" name="sexe" value="Féminin" required> Féminin</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="situation_familiale">Situation familiale <span style="color: var(--primary);">*</span></label>
+                        <select id="situation_familiale" name="situation_familiale" required>
+                            <option value="" disabled selected>-- Sélectionnez --</option>
+                            <option value="Célibataire">Célibataire</option>
+                            <option value="Marié(e)">Marié(e)</option>
+                            <option value="Divorcé(e)">Divorcé(e)</option>
+                            <option value="Veuf(ve)">Veuf(ve)</option>
+                            <option value="En couple">En couple</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quartier">Quartier / Localité <span style="color: var(--primary);">*</span></label>
+                        <input type="text" id="quartier" name="quartier" placeholder="Ex: Cadjehoun, Cotonou" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profession">Profession <span style="color: var(--primary);">*</span></label>
+                        <select id="profession" name="profession" required>
+                            <option value="" disabled selected>-- Sélectionnez votre profession --</option>
+                            <option value="Agriculteur">Agriculteur / Agricultrice</option>
+                            <option value="Commerçant">Commerçant(e)</option>
+                            <option value="Artisan">Artisan(e)</option>
+                            <option value="Fonctionnaire">Fonctionnaire</option>
+                            <option value="Privé">Employé(e) du privé</option>
+                            <option value="Étudiant">Étudiant(e)</option>
+                            <option value="Retraité">Retraité(e)</option>
+                            <option value="Sans emploi">Sans emploi</option>
+                            <option value="Autre">Autre (à préciser)</option>
+                        </select>
+                        <div class="conditional-field" id="profession_autre_container">
+                            <label for="profession_autre">Précisez votre profession</label>
+                            <input type="text" id="profession_autre" name="profession_autre" placeholder="Ex: Mécanicien, Coiffeuse, etc.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="niveau_education">Niveau d'éducation <span style="color: var(--primary);">*</span></label>
+                        <select id="niveau_education" name="niveau_education" required>
+                            <option value="" disabled selected>-- Sélectionnez --</option>
+                            <option value="Aucun">Aucun</option>
+                            <option value="Primaire">Primaire</option>
+                            <option value="Secondaire">Secondaire</option>
+                            <option value="Bac">Baccalauréat</option>
+                            <option value="Supérieur">Supérieur (Licence, Master, Doctorat)</option>
+                            <option value="Formation pro">Formation professionnelle</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <!-- 2. REVENUS & DÉPENSES -->
+                <fieldset>
+                    <legend><i class="fas fa-coins"></i> Revenus & Dépenses</legend>
+
+                    <div class="form-group">
+                        <label>Sources de revenus <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="sources_revenus" value="Salaire"> Salaire (emploi fixe)</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Commerce"> Commerce / Petit business</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Agriculture"> Agriculture / Élevage</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Pêche"> Pêche / Aquaculture</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Artisanat"> Artisanat</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Prestations"> Prestations de services</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Transferts"> Transferts (famille, diaspora)</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Rentes"> Rentes / Investissements</label>
+                            <label><input type="checkbox" name="sources_revenus" value="Autre"> Autre</label>
+                        </div>
+                        <div class="conditional-field" id="sources_revenus_autre_container">
+                            <label for="sources_revenus_autre">Précisez votre source de revenus</label>
+                            <input type="text" id="sources_revenus_autre" name="sources_revenus_autre" placeholder="Ex: Location, Travail saisonnier, etc.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="revenu_mensuel">Revenu mensuel moyen <span style="color: var(--primary);">*</span></label>
+                        <select id="revenu_mensuel" name="revenu_mensuel" required>
+                            <option value="" disabled selected>-- Sélectionnez --</option>
+                            <option value="Moins de 50 000 FCFA">Moins de 50 000 FCFA</option>
+                            <option value="50 000 - 100 000 FCFA">50 000 - 100 000 FCFA</option>
+                            <option value="100 000 - 200 000 FCFA">100 000 - 200 000 FCFA</option>
+                            <option value="200 000 - 300 000 FCFA">200 000 - 300 000 FCFA</option>
+                            <option value="300 000 - 500 000 FCFA">300 000 - 500 000 FCFA</option>
+                            <option value="Plus de 500 000 FCFA">Plus de 500 000 FCFA</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Dépenses les plus lourdes <span style="color: var(--primary);">*</span> (classez par ordre d'importance)</label>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                            <div>
+                                <label style="font-size: 0.85rem; color: var(--gray);">1ère dépense (la plus lourde)</label>
+                                <select name="depense_lourde_1" required>
+                                    <option value="" disabled selected>-- Choisissez --</option>
+                                    <option value="Alimentation">Alimentation</option>
+                                    <option value="Logement">Logement / Loyer</option>
+                                    <option value="Transport">Transport</option>
+                                    <option value="Santé">Santé / Soins médicaux</option>
+                                    <option value="Éducation">Éducation / Scolarité</option>
+                                    <option value="Eau/Électricité">Eau / Électricité</option>
+                                    <option value="Communication">Communication (Internet, Téléphone)</option>
+                                    <option value="Habillement">Habillement</option>
+                                    <option value="Loisirs">Loisirs / Divertissements</option>
+                                    <option value="Autre">Autre</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label style="font-size: 0.85rem; color: var(--gray);">2ème dépense</label>
+                                <select name="depense_lourde_2" required>
+                                    <option value="" disabled selected>-- Choisissez --</option>
+                                    <option value="Alimentation">Alimentation</option>
+                                    <option value="Logement">Logement / Loyer</option>
+                                    <option value="Transport">Transport</option>
+                                    <option value="Santé">Santé / Soins médicaux</option>
+                                    <option value="Éducation">Éducation / Scolarité</option>
+                                    <option value="Eau/Électricité">Eau / Électricité</option>
+                                    <option value="Communication">Communication (Internet, Téléphone)</option>
+                                    <option value="Habillement">Habillement</option>
+                                    <option value="Loisirs">Loisirs / Divertissements</option>
+                                    <option value="Autre">Autre</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label style="font-size: 0.85rem; color: var(--gray);">3ème dépense</label>
+                                <select name="depense_lourde_3" required>
+                                    <option value="" disabled selected>-- Choisissez --</option>
+                                    <option value="Alimentation">Alimentation</option>
+                                    <option value="Logement">Logement / Loyer</option>
+                                    <option value="Transport">Transport</option>
+                                    <option value="Santé">Santé / Soins médicaux</option>
+                                    <option value="Éducation">Éducation / Scolarité</option>
+                                    <option value="Eau/Électricité">Eau / Électricité</option>
+                                    <option value="Communication">Communication (Internet, Téléphone)</option>
+                                    <option value="Habillement">Habillement</option>
+                                    <option value="Loisirs">Loisirs / Divertissements</option>
+                                    <option value="Autre">Autre</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="conditional-field" id="depense_autre_container">
+                            <label for="depense_autre">Si vous avez sélectionné "Autre", précisez laquelle</label>
+                            <input type="text" id="depense_autre" name="depense_autre" placeholder="Ex: Épargne, Dettes, etc.">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- 3. BESOINS QUOTIDIENS & CADRE DE VIE -->
+                <fieldset>
+                    <legend><i class="fas fa-home"></i> Besoins quotidiens & Cadre de vie</legend>
+
+                    <div class="form-group">
+                        <label>Principaux défis du quotidien <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="defis_quotidiens" value="Accès à l'eau"> Accès à l'eau potable</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Électricité"> Coupures fréquentes d'électricité</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Routes"> Mauvais état des routes</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Insécurité"> Insécurité</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Santé"> Accès difficile aux soins de santé</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Éducation"> Qualité de l'éducation</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Emploi"> Difficultés d'emploi / Chômage</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Transport"> Transport en commun insuffisant</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Assainissement"> Assainissement / Gestion des déchets</label>
+                            <label><input type="checkbox" name="defis_quotidiens" value="Autre"> Autre</label>
+                        </div>
+                        <div class="conditional-field" id="defis_autre_container">
+                            <label for="defis_autre">Précisez votre défi</label>
+                            <input type="text" id="defis_autre" name="defis_autre" placeholder="Ex: Accès au crédit, Propreté, etc.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Services/produits manquants dans votre localité <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="services_manquants" value="Marché"> Marché moderne</label>
+                            <label><input type="checkbox" name="services_manquants" value="Banque"> Banque / Microfinance</label>
+                            <label><input type="checkbox" name="services_manquants" value="Santé"> Centre de santé / Pharmacie</label>
+                            <label><input type="checkbox" name="services_manquants" value="École"> École / Centre de formation</label>
+                            <label><input type="checkbox" name="services_manquants" value="Eau"> Forage / Point d'eau</label>
+                            <label><input type="checkbox" name="services_manquants" value="Transport"> Transport en commun</label>
+                            <label><input type="checkbox" name="services_manquants" value="Internet"> Accès Internet / Cybercafé</label>
+                            <label><input type="checkbox" name="services_manquants" value="Électricité"> Électricité / Énergie</label>
+                            <label><input type="checkbox" name="services_manquants" value="Loisirs"> Espaces de loisirs</label>
+                            <label><input type="checkbox" name="services_manquants" value="Autre"> Autre</label>
+                        </div>
+                        <div class="conditional-field" id="services_autre_container">
+                            <label for="services_autre">Précisez le service manquant</label>
+                            <input type="text" id="services_autre" name="services_autre" placeholder="Ex: Bibliothèque, Terrain de sport, etc.">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- 4. CONSOMMATION & HABITATS D'ACHAT -->
+                <fieldset>
+                    <legend><i class="fas fa-shopping-cart"></i> Consommation & Habitats d'achat</legend>
+
+                    <div class="form-group">
+                        <label>Où achetez-vous habituellement ? <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="lieux_achat" value="Marché"> Marché ouvert / Public</label>
+                            <label><input type="checkbox" name="lieux_achat" value="Boutique"> Boutique de quartier / Alimentation</label>
+                            <label><input type="checkbox" name="lieux_achat" value="Supermarché"> Supermarché / Grande surface</label>
+                            <label><input type="checkbox" name="lieux_achat" value="Vendeur ambulant"> Vendeur ambulant</label>
+                            <label><input type="checkbox" name="lieux_achat" value="Internet"> Internet / E-commerce</label>
+                            <label><input type="checkbox" name="lieux_achat" value="Coopérative"> Coopérative / Groupe d'achat</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Produits/services que vous utilisez le plus souvent <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="produits_utilises" value="Alimentation"> Alimentation / Produits de première nécessité</label>
+                            <label><input type="checkbox" name="produits_utilises" value="Habillement"> Habillement / Chaussures</label>
+                            <label><input type="checkbox" name="produits_utilises" value="Transport"> Transport / Carburant</label>
+                            <label><input type="checkbox" name="produits_utilises" value="Télécom"> Télécom / Internet / Crédit téléphone</label>
+                            <label><input type="checkbox" name="produits_utilises" value="Soins"> Soins corporels / Produits d'hygiène</label>
+                            <label><input type="checkbox" name="produits_utilises" value="Éducation"> Éducation / Fournitures scolaires</label>
+                            <label><input type="checkbox" name="produits_utilises" value="Loisirs"> Loisirs / Divertissements</label>
+                            <label><input type="checkbox" name="produits_utilises" value="Santé"> Santé / Médicaments</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pour quels produits aimeriez-vous payer moins cher ? <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="produits_moins_cher" value="Alimentation"> Alimentation</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Électricité"> Électricité</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Eau"> Eau</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Transport"> Transport / Carburant</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Internet"> Internet / Communication</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Logement"> Logement / Loyer</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Santé"> Santé / Médicaments</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Éducation"> Éducation / Scolarité</label>
+                            <label><input type="checkbox" name="produits_moins_cher" value="Autre"> Autre</label>
+                        </div>
+                        <div class="conditional-field" id="produits_autre_container">
+                            <label for="produits_autre">Précisez</label>
+                            <input type="text" id="produits_autre" name="produits_autre" placeholder="Ex: Habillement, Loisirs, etc.">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- 5. OPPORTUNITÉS & ATTENTES -->
+                <fieldset>
+                    <legend><i class="fas fa-chart-line"></i> Opportunités & Attentes</legend>
+
+                    <div class="form-group">
+                        <label for="changement_priorite">Si vous étiez maire, quel serait votre premier chantier ? <span style="color: var(--primary);">*</span></label>
+                        <select id="changement_priorite" name="changement_priorite" required>
+                            <option value="" disabled selected>-- Sélectionnez --</option>
+                            <option value="Routes">Routes et infrastructures</option>
+                            <option value="Eau">Accès à l'eau potable</option>
+                            <option value="Électricité">Électricité / Énergie</option>
+                            <option value="Santé">Santé / Hôpitaux</option>
+                            <option value="Éducation">Éducation / Écoles</option>
+                            <option value="Emploi">Création d'emplois</option>
+                            <option value="Sécurité">Sécurité</option>
+                            <option value="Assainissement">Assainissement / Environnement</option>
+                            <option value="Numérique">Développement numérique</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                        <div class="conditional-field" id="changement_autre_container">
+                            <label for="changement_autre">Précisez votre priorité</label>
+                            <input type="text" id="changement_autre" name="changement_autre" placeholder="Ex: Marché, Transport, etc.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quels nouveaux services seraient utiles dans votre localité ? <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="nouveaux_services" value="Transport public"> Transport public moderne</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Marché nocturne"> Marché nocturne / Boutiques 24h/24</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Formation pro"> Centre de formation professionnelle</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Crédit"> Service de crédit / Microfinance</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Déchets"> Service de ramassage des déchets</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Internet"> Espace public numérique / Wi-Fi gratuit</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Crèche"> Crèche / Garderie</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Sport"> Espace sportif / Salle de sport</label>
+                            <label><input type="checkbox" name="nouveaux_services" value="Autre"> Autre</label>
+                        </div>
+                        <div class="conditional-field" id="services_utiles_autre_container">
+                            <label for="services_utiles_autre">Précisez le service utile</label>
+                            <input type="text" id="services_utiles_autre" name="services_utiles_autre" placeholder="Ex: Bibliothèque, Pharmacie de garde, etc.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Seriez-vous prêt à payer pour un service amélioré ? <span style="color: var(--primary);">*</span></label>
+                        <div class="radio-group" id="pret_a_payer_group">
+                            <label><input type="radio" name="pret_a_payer" value="Oui" required> Oui, tout à fait</label>
+                            <label><input type="radio" name="pret_a_payer" value="Non" required> Non, pas du tout</label>
+                            <label><input type="radio" name="pret_a_payer" value="Ça dépend" required> Ça dépend du service</label>
+                        </div>
+                        <div class="conditional-field" id="montant_preparation_container">
+                            <label for="montant_preparation">Quel montant supplémentaire seriez-vous prêt à payer par mois ?</label>
+                            <select id="montant_preparation" name="montant_preparation">
+                                <option value="" disabled selected>-- Sélectionnez --</option>
+                                <option value="Moins de 2000 FCFA">Moins de 2000 FCFA</option>
+                                <option value="2000 - 5000 FCFA">2000 - 5000 FCFA</option>
+                                <option value="5000 - 10 000 FCFA">5000 - 10 000 FCFA</option>
+                                <option value="10 000 - 20 000 FCFA">10 000 - 20 000 FCFA</option>
+                                <option value="Plus de 20 000 FCFA">Plus de 20 000 FCFA</option>
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- 6. PERCEPTION ÉCONOMIQUE & ENTREPRENEURIAT -->
+                <fieldset>
+                    <legend><i class="fas fa-briefcase"></i> Perception économique & Entrepreneuriat</legend>
+
+                    <div class="form-group">
+                        <label>Deux secteurs offrant le plus d'opportunités selon vous <span style="color: var(--primary);">*</span></label>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                            <div>
+                                <label style="font-size: 0.85rem; color: var(--gray);">Premier secteur</label>
+                                <select name="secteur_opportunite_1" required>
+                                    <option value="" disabled selected>-- Choisissez --</option>
+                                    <option value="Agriculture">Agriculture</option>
+                                    <option value="Élevage">Élevage</option>
+                                    <option value="Pêche">Pêche / Aquaculture</option>
+                                    <option value="Commerce">Commerce / Distribution</option>
+                                    <option value="Artisanat">Artisanat</option>
+                                    <option value="Transport">Transport / Logistique</option>
+                                    <option value="BTP">BTP / Construction</option>
+                                    <option value="Numérique">Numérique / TIC / Digital</option>
+                                    <option value="Tourisme">Tourisme / Hôtellerie</option>
+                                    <option value="Santé">Santé / Services médicaux</option>
+                                    <option value="Éducation">Éducation / Formation</option>
+                                    <option value="Énergie">Énergies renouvelables</option>
+                                    <option value="Autre">Autre</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label style="font-size: 0.85rem; color: var(--gray);">Deuxième secteur</label>
+                                <select name="secteur_opportunite_2" required>
+                                    <option value="" disabled selected>-- Choisissez --</option>
+                                    <option value="Agriculture">Agriculture</option>
+                                    <option value="Élevage">Élevage</option>
+                                    <option value="Pêche">Pêche / Aquaculture</option>
+                                    <option value="Commerce">Commerce / Distribution</option>
+                                    <option value="Artisanat">Artisanat</option>
+                                    <option value="Transport">Transport / Logistique</option>
+                                    <option value="BTP">BTP / Construction</option>
+                                    <option value="Numérique">Numérique / TIC / Digital</option>
+                                    <option value="Tourisme">Tourisme / Hôtellerie</option>
+                                    <option value="Santé">Santé / Services médicaux</option>
+                                    <option value="Éducation">Éducation / Formation</option>
+                                    <option value="Énergie">Énergies renouvelables</option>
+                                    <option value="Autre">Autre</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="conditional-field" id="secteur_autre_container">
+                            <label for="secteur_autre">Si vous avez sélectionné "Autre", précisez le secteur</label>
+                            <input type="text" id="secteur_autre" name="secteur_autre" placeholder="Ex: Industrie, Services, etc.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Principaux obstacles à la création d'entreprise <span style="color: var(--primary);">*</span> (plusieurs choix possibles)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Manque de financement"> Manque de financement / Accès au crédit</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Manque de formation"> Manque de formation / Compétences</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Procédures administratives"> Procédures administratives complexes</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Fiscalité"> Fiscalité trop lourde</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Marché"> Marché trop petit / Peu de clients</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Concurrence"> Concurrence déloyale / Informelle</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Insécurité"> Insécurité / Instabilité</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Infrastructures"> Manque d'infrastructures</label>
+                            <label><input type="checkbox" name="obstacles_entrepreneuriat" value="Autre"> Autre</label>
+                        </div>
+                        <div class="conditional-field" id="obstacles_autre_container">
+                            <label for="obstacles_autre">Précisez l'obstacle</label>
+                            <input type="text" id="obstacles_autre" name="obstacles_autre" placeholder="Ex: Corruption, Accès au foncier, etc.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="idees_projets">Avez-vous des idées de projets ou des besoins spécifiques pour votre localité ?</label>
+                        <textarea id="idees_projets" name="idees_projets" rows="4" placeholder="Décrivez vos idées de projets, initiatives ou besoins que vous aimeriez voir se réaliser..."></textarea>
+                        <small style="color: var(--gray);">(Optionnel - Partagez vos idées pour le développement de votre communauté)</small>
+                    </div>
+                </fieldset>
+
+                <!-- Bouton de soumission -->
+                <div class="form-group" style="text-align: center; margin-top: 2rem;">
+                    <button type="submit" class="btn-submit" id="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Envoyer mes réponses
+                    </button>
+                </div>
+                
+                <!-- Message de confirmation -->
+                <div id="form-message"></div>
+                
+                <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem;">
+                    <i class="fas fa-lock" style="color: var(--primary);"></i> 
+                    Toutes les informations sont confidentielles et utilisées uniquement à des fins de recherche
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" data-scroll>
+                    <a href="index.html" class="logo">ASM<span class="dot">.</span></a>
+                    <p>Étudiant en Licence 1 Systèmes Informatiques et Logiciels, passionné par le développement et les nouvelles technologies.</p>
+                </div>
+                
+                <div class="footer-links" data-scroll-delay="100">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html#accueil">Accueil</a></li>
+                        <li><a href="index.html#profil">Profil</a></li>
+                        <li><a href="index.html#competences">Compétences</a></li>
+                        <li><a href="index.html#projets">Accès Projets</a></li>
+                        <li><a href="index.html#parcours">Parcours</a></li>
+                        <li><a href="enquete.html">Enquête ESCAE-BÉNIN</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter" data-scroll-delay="200">
+                    <h4>Restons connectés</h4>
+                    <p>Inscrivez-vous pour recevoir des mises à jour sur mes projets et les résultats de l'enquête.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Votre email" id="newsletter-email">
+                        <button type="button" id="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ALLE Marcel. Tous droits réservés.</p>
+                <p>Licence 1 Systèmes Informatiques et Logiciels - Université ESCAE-Bénin</p>
+                <p class="footer-links-small">
+                    <a href="documents/cv_alle_marcel.pdf" download><i class="fas fa-file-pdf"></i> Télécharger mon CV</a> | 
+                    <a href="index.html#contact"><i class="fas fa-envelope"></i> Me contacter</a> | 
+                    <a href="mentions-legales.html">Mentions légales</a> | 
+                    <a href="#">Confidentialité</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+-->
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="enquete.js"></script>
+    
+    <!-- Script pour le menu mobile -->
+    <script>
+        // Menu mobile
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        
+        if (menuToggle && navLinks) {
+            menuToggle.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+                const icon = this.querySelector('i');
+                if (navLinks.classList.contains('active')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+            
+            // Fermer le menu quand on clique sur un lien
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.classList.remove('active');
+                    const icon = menuToggle.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('fa-times');
+                        icon.classList.add('fa-bars');
+                    }
+                });
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration - Réponses Enquête</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* (Le style reste inchangé, identique à l'original) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f9fa;
+            padding: 20px;
+            color: #212529;
+        }
+
+        body.dark-mode {
+            background: #1a1a1a;
+            color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #4361ee;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        body.dark-mode .stat-card {
+            background: #2d2d2d;
+            color: #f8f9fa;
+        }
+
+        .stat-icon {
+            font-size: 2.5rem;
+            color: #4361ee;
+            margin-bottom: 15px;
+        }
+
+        .stat-card h3 {
+            margin: 10px 0;
+            color: #6c757d;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        body.dark-mode .stat-card h3 {
+            color: #adb5bd;
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #4361ee;
+        }
+
+        .export-buttons {
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background: #4361ee;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(67, 97, 238, 0.2);
+        }
+
+        .btn:hover {
+            background: #3a56d4;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(67, 97, 238, 0.3);
+        }
+
+        .btn-danger {
+            background: #f94144;
+        }
+
+        .btn-danger:hover {
+            background: #d63031;
+        }
+
+        .btn-success {
+            background: #4bb543;
+        }
+
+        .btn-success:hover {
+            background: #3a9e3a;
+        }
+
+        .search-section {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        body.dark-mode .search-section {
+            background: #2d2d2d;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 12px 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        body.dark-mode .search-box input {
+            background: #3d3d3d;
+            border-color: #4d4d4d;
+            color: #f8f9fa;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: #4361ee;
+            box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.1);
+        }
+
+        .filter-badge {
+            background: #e9ecef;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        body.dark-mode .filter-badge {
+            background: #3d3d3d;
+            color: #f8f9fa;
+        }
+
+        .filter-badge.active {
+            background: #4361ee;
+            color: white;
+        }
+
+        .responses-container {
+            margin-top: 30px;
+        }
+
+        .response-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid #4361ee;
+        }
+
+        body.dark-mode .response-card {
+            background: #2d2d2d;
+        }
+
+        .response-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .response-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e9ecef;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        body.dark-mode .response-header {
+            border-bottom-color: #4d4d4d;
+        }
+
+        .response-id {
+            font-weight: 600;
+            color: #4361ee;
+            background: rgba(67, 97, 238, 0.1);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .response-date {
+            color: #6c757d;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .response-data {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .data-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        body.dark-mode .data-item {
+            background: #3d3d3d;
+        }
+
+        .data-item:hover {
+            background: #e9ecef;
+        }
+
+        body.dark-mode .data-item:hover {
+            background: #4d4d4d;
+        }
+
+        .data-item strong {
+            color: #4361ee;
+            display: block;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+
+        .data-item span {
+            color: #6c757d;
+            display: block;
+            margin-bottom: 5px;
+            padding: 3px 0;
+            border-bottom: 1px dashed #dee2e6;
+        }
+
+        body.dark-mode .data-item span {
+            color: #adb5bd;
+            border-bottom-color: #4d4d4d;
+        }
+
+        .data-item i {
+            width: 20px;
+            margin-right: 5px;
+            color: #4361ee;
+        }
+
+        .no-data {
+            text-align: center;
+            padding: 50px;
+            color: #6c757d;
+            font-size: 1.2rem;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .page-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 2px solid #e9ecef;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        body.dark-mode .page-btn {
+            background: #2d2d2d;
+            border-color: #4d4d4d;
+            color: #f8f9fa;
+        }
+
+        .page-btn.active {
+            background: #4361ee;
+            border-color: #4361ee;
+            color: white;
+        }
+
+        .page-btn:hover:not(.active) {
+            border-color: #4361ee;
+            color: #4361ee;
+        }
+
+        .theme-toggle-admin {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: white;
+            border: 2px solid #4361ee;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: #4361ee;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .theme-toggle-admin:hover {
+            transform: scale(1.1);
+        }
+
+        body.dark-mode .theme-toggle-admin {
+            background: #2d2d2d;
+            color: #f8f9fa;
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .export-buttons {
+                flex-direction: column;
+            }
+            
+            .response-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .search-box {
+                flex-direction: column;
+            }
+            
+            .search-box input {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="theme-toggle-admin" id="theme-toggle" aria-label="Changer de thème">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <div class="container">
+        <h1><i class="fas fa-chart-bar"></i> Administration - Réponses Enquête</h1>
+        
+        <div class="stats-grid" id="stats-container"></div>
+        
+        <div class="export-buttons">
+            <button class="btn" onclick="exportToCSV()">
+                <i class="fas fa-file-csv"></i> Exporter en CSV
+            </button>
+            <button class="btn" onclick="exportToJSON()">
+                <i class="fas fa-file-code"></i> Exporter en JSON
+            </button>
+            <button class="btn btn-success" onclick="exportStats()">
+                <i class="fas fa-chart-pie"></i> Exporter statistiques
+            </button>
+            <button class="btn btn-danger" onclick="clearAllResponses()">
+                <i class="fas fa-trash"></i> Effacer toutes les données
+            </button>
+        </div>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Rechercher par nom, profession, localité...">
+                <select id="filterSelect" class="btn" style="background: #e9ecef; color: #212529;">
+                    <option value="all">Tous les répondants</option>
+                    <option value="age">Tranche d'âge</option>
+                    <option value="sexe">Sexe</option>
+                    <option value="revenu">Revenu</option>
+                </select>
+                <span class="filter-badge" onclick="resetFilters()">
+                    <i class="fas fa-redo-alt"></i> Réinitialiser
+                </span>
+            </div>
+        </div>
+
+        <div class="responses-container" id="responses-container">
+            <div class="no-data">
+                <i class="fas fa-spinner fa-spin fa-3x"></i>
+                <p>Chargement des données...</p>
+            </div>
+        </div>
+
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <script>
+        // Gestion du thème
+        const themeToggle = document.getElementById('theme-toggle');
+        if (themeToggle) {
+            const savedTheme = localStorage.getItem('admin-theme') || 'light';
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-mode');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            }
+
+            themeToggle.addEventListener('click', () => {
+                document.body.classList.toggle('dark-mode');
+                const isDark = document.body.classList.contains('dark-mode');
+                localStorage.setItem('admin-theme', isDark ? 'dark' : 'light');
+                themeToggle.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+            });
+        }
+
+        // Variables globales
+        let allResponses = [];
+        let filteredResponses = [];
+        let currentPage = 1;
+        const itemsPerPage = 10;
+
+        // Charger les réponses (depuis le serveur puis localStorage)
+        function loadResponses() {
+            const container = document.getElementById('responses-container');
+            container.innerHTML = '<div class="no-data"><i class="fas fa-spinner fa-spin fa-3x"></i><p>Chargement des données du serveur...</p></div>';
+            
+            // Initialiser avec les données locales
+            allResponses = JSON.parse(localStorage.getItem('enquete_responses') || '[]');
+            
+            // Charger depuis le serveur
+            fetch('admin-get-data.php')
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success && data.data.length > 0) {
+                        // Fusionner avec les données locales (éviter les doublons)
+                        const serverIds = new Set(data.data.map(r => r.id_reponse));
+                        const localResponses = allResponses.filter(r => !serverIds.has(r.id_reponse));
+                        
+                        // Combiner et sauvegarder dans localStorage
+                        allResponses = [...data.data, ...localResponses];
+                        localStorage.setItem('enquete_responses', JSON.stringify(allResponses));
+                        
+                        console.log(`✅ ${data.data.length} réponses chargées depuis le serveur`);
+                    }
+                    
+                    // Mettre à jour l'affichage
+                    filteredResponses = [...allResponses];
+                    displayStats();
+                    displayResponses();
+                    updatePagination();
+                })
+                .catch(error => {
+                    console.error('❌ Erreur chargement serveur:', error);
+                    // Utiliser seulement les données locales
+                    filteredResponses = [...allResponses];
+                    displayStats();
+                    displayResponses();
+                    updatePagination();
+                    
+                    if (allResponses.length === 0) {
+                        container.innerHTML = '<div class="no-data"><i class="fas fa-cloud-upload-alt fa-3x"></i><p>Aucune réponse trouvée. Les nouvelles réponses apparaîtront ici.</p></div>';
+                    }
+                });
+        }
+
+        // Afficher les statistiques
+        function displayStats() {
+            const statsContainer = document.getElementById('stats-container');
+            
+            if (allResponses.length === 0) {
+                statsContainer.innerHTML = `
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-database"></i></div>
+                        <div class="stat-number">0</div>
+                        <h3>Aucune réponse</h3>
+                    </div>
+                `;
+                return;
+            }
+            
+            // Calculer les statistiques
+            const hommes = allResponses.filter(r => r.sexe === 'Masculin').length;
+            const femmes = allResponses.filter(r => r.sexe === 'Féminin').length;
+            
+            const ages = {};
+            allResponses.forEach(r => {
+                ages[r.age] = (ages[r.age] || 0) + 1;
+            });
+            
+            const revenus = {};
+            allResponses.forEach(r => {
+                revenus[r.revenu_mensuel] = (revenus[r.revenu_mensuel] || 0) + 1;
+            });
+            
+            const agePlusFrequant = Object.keys(ages).reduce((a, b) => ages[a] > ages[b] ? a : b, '');
+            
+            statsContainer.innerHTML = `
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number">${allResponses.length}</div>
+                    <h3>Total réponses</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-male"></i></div>
+                    <div class="stat-number">${hommes}</div>
+                    <h3>Hommes</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-female"></i></div>
+                    <div class="stat-number">${femmes}</div>
+                    <h3>Femmes</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="stat-number">${agePlusFrequant || 'N/A'}</div>
+                    <h3>Tranche d'âge principale</h3>
+                </div>
+            `;
+        }
+
+        // Afficher les réponses avec pagination
+        function displayResponses() {
+            const container = document.getElementById('responses-container');
+            
+            if (filteredResponses.length === 0) {
+                container.innerHTML = '<div class="no-data"><i class="fas fa-folder-open fa-3x"></i><p>Aucune réponse trouvée.</p></div>';
+                return;
+            }
+            
+            const start = (currentPage - 1) * itemsPerPage;
+            const end = start + itemsPerPage;
+            const paginatedResponses = filteredResponses.slice(start, end);
+            
+            container.innerHTML = paginatedResponses.map((resp, index) => {
+                const date = resp.date_soumission ? new Date(resp.date_soumission).toLocaleString() : 'Date inconnue';
+                
+                return `
+                    <div class="response-card">
+                        <div class="response-header">
+                            <span class="response-id">
+                                <i class="fas fa-id-card"></i> ${resp.id_reponse || 'ID-' + (start + index)}
+                            </span>
+                            <span class="response-date">
+                                <i class="fas fa-calendar"></i> ${date}
+                            </span>
+                        </div>
+                        <div class="response-data">
+                            <div class="data-item">
+                                <strong><i class="fas fa-user"></i> Informations personnelles</strong>
+                                <span><i class="fas fa-user-tag"></i> Nom: ${resp.nom || 'Non renseigné'}</span>
+                                <span><i class="fas fa-calendar-alt"></i> Âge: ${resp.age || 'Non renseigné'}</span>
+                                <span><i class="fas fa-venus-mars"></i> Sexe: ${resp.sexe || 'Non renseigné'}</span>
+                                <span><i class="fas fa-heart"></i> Situation: ${resp.situation_familiale || 'Non renseigné'}</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Quartier: ${resp.quartier || 'Non renseigné'}</span>
+                            </div>
+                            <div class="data-item">
+                                <strong><i class="fas fa-briefcase"></i> Profession & Revenu</strong>
+                                <span><i class="fas fa-user-md"></i> Profession: ${resp.profession || 'Non renseigné'}</span>
+                                ${resp.profession_details ? `<span><i class="fas fa-pen"></i> Détails: ${resp.profession_details}</span>` : ''}
+                                <span><i class="fas fa-graduation-cap"></i> Niveau: ${resp.niveau_education || 'Non renseigné'}</span>
+                                <span><i class="fas fa-money-bill"></i> Revenu: ${resp.revenu_mensuel || 'Non renseigné'}</span>
+                                ${resp.sources_revenus ? `<span><i class="fas fa-coins"></i> Sources: ${Array.isArray(resp.sources_revenus) ? resp.sources_revenus.join(', ') : resp.sources_revenus}</span>` : ''}
+                            </div>
+                            <div class="data-item">
+                                <strong><i class="fas fa-coins"></i> Dépenses</strong>
+                                <span><i class="fas fa-1"></i> 1ère: ${resp.depense_lourde_1 || '-'}</span>
+                                <span><i class="fas fa-2"></i> 2ème: ${resp.depense_lourde_2 || '-'}</span>
+                                <span><i class="fas fa-3"></i> 3ème: ${resp.depense_lourde_3 || '-'}</span>
+                                ${resp.depense_autre ? `<span><i class="fas fa-pen"></i> Autre: ${resp.depense_autre}</span>` : ''}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Mettre à jour la pagination
+        function updatePagination() {
+            const pagination = document.getElementById('pagination');
+            const totalPages = Math.ceil(filteredResponses.length / itemsPerPage);
+            
+            if (totalPages <= 1) {
+                pagination.innerHTML = '';
+                return;
+            }
+            
+            let buttons = '';
+            for (let i = 1; i <= totalPages; i++) {
+                buttons += `<button class="page-btn ${i === currentPage ? 'active' : ''}" onclick="goToPage(${i})">${i}</button>`;
+            }
+            
+            pagination.innerHTML = buttons;
+        }
+
+        // Aller à une page spécifique
+        window.goToPage = function(page) {
+            currentPage = page;
+            displayResponses();
+            updatePagination();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        // Recherche et filtres
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            filterResponses(searchTerm, document.getElementById('filterSelect').value);
+        });
+
+        document.getElementById('filterSelect').addEventListener('change', function(e) {
+            filterResponses(document.getElementById('searchInput').value.toLowerCase(), e.target.value);
+        });
+
+        function filterResponses(searchTerm, filterType) {
+            filteredResponses = allResponses.filter(resp => {
+                if (filterType === 'age') {
+                    return resp.age && resp.age.toLowerCase().includes(searchTerm);
+                } else if (filterType === 'sexe') {
+                    return resp.sexe && resp.sexe.toLowerCase().includes(searchTerm);
+                } else if (filterType === 'revenu') {
+                    return resp.revenu_mensuel && resp.revenu_mensuel.toLowerCase().includes(searchTerm);
+                } else {
+                    // Recherche générale
+                    return Object.values(resp).some(val => 
+                        val && val.toString().toLowerCase().includes(searchTerm)
+                    );
+                }
+            });
+            
+            currentPage = 1;
+            displayResponses();
+            updatePagination();
+        }
+
+        window.resetFilters = function() {
+            document.getElementById('searchInput').value = '';
+            document.getElementById('filterSelect').value = 'all';
+            filteredResponses = [...allResponses];
+            currentPage = 1;
+            displayResponses();
+            updatePagination();
+        };
+
+        // Export CSV
+        window.exportToCSV = function() {
+            if (allResponses.length === 0) {
+                alert('Aucune donnée à exporter');
+                return;
+            }
+            
+            const headers = new Set();
+            allResponses.forEach(resp => Object.keys(resp).forEach(key => headers.add(key)));
+            const headerArray = Array.from(headers);
+            
+            let csvContent = headerArray.join(';') + '\n';
+            
+            allResponses.forEach(resp => {
+                const row = headerArray.map(header => {
+                    let value = resp[header] || '';
+                    if (Array.isArray(value)) value = value.join('; ');
+                    if (typeof value === 'object') value = JSON.stringify(value);
+                    return `"${String(value).replace(/"/g, '""')}"`;
+                }).join(';');
+                csvContent += row + '\n';
+            });
+            
+            const blob = new Blob(['\uFEFF' + csvContent], {type: 'text/csv;charset=utf-8;'});
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `enquete_responses_${new Date().toISOString().split('T')[0]}.csv`;
+            link.click();
+        };
+
+        // Export JSON
+        window.exportToJSON = function() {
+            if (allResponses.length === 0) {
+                alert('Aucune donnée à exporter');
+                return;
+            }
+            
+            const dataStr = JSON.stringify(allResponses, null, 2);
+            const blob = new Blob([dataStr], {type: 'application/json'});
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `enquete_responses_${new Date().toISOString().split('T')[0]}.json`;
+            link.click();
+        };
+
+        // Export statistiques
+        window.exportStats = function() {
+            if (allResponses.length === 0) {
+                alert('Aucune donnée à exporter');
+                return;
+            }
+            
+            const stats = {
+                total: allResponses.length,
+                date_export: new Date().toISOString(),
+                repartition_sexe: {
+                    hommes: allResponses.filter(r => r.sexe === 'Masculin').length,
+                    femmes: allResponses.filter(r => r.sexe === 'Féminin').length
+                },
+                repartition_age: {},
+                repartition_revenu: {},
+                repartition_profession: {}
+            };
+            
+            allResponses.forEach(r => {
+                if (r.age) stats.repartition_age[r.age] = (stats.repartition_age[r.age] || 0) + 1;
+                if (r.revenu_mensuel) stats.repartition_revenu[r.revenu_mensuel] = (stats.repartition_revenu[r.revenu_mensuel] || 0) + 1;
+                if (r.profession) stats.repartition_profession[r.profession] = (stats.repartition_profession[r.profession] || 0) + 1;
+            });
+            
+            const dataStr = JSON.stringify(stats, null, 2);
+            const blob = new Blob([dataStr], {type: 'application/json'});
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `statistiques_enquete_${new Date().toISOString().split('T')[0]}.json`;
+            link.click();
+        };
+
+        // Effacer toutes les réponses
+        window.clearAllResponses = function() {
+            if (confirm('⚠️ Êtes-vous sûr de vouloir effacer TOUTES les réponses ? Cette action est irréversible.')) {
+                localStorage.removeItem('enquete_responses');
+                // Optionnel : demander au serveur de supprimer aussi les fichiers
+                loadResponses();
+            }
+        };
+
+        // Charger les données au démarrage
+        document.addEventListener('DOMContentLoaded', loadResponses);
+    </script>
+</body>
+</html>

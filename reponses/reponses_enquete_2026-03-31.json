@@ -1,0 +1,54 @@
+[
+    {
+        "nom": "NONHOUEGNON Philbert",
+        "age": "18-25",
+        "sexe": "Masculin",
+        "situation_familiale": "Célibataire",
+        "quartier": "cotonou",
+        "profession": "Sans emploi",
+        "niveau_education": "Supérieur",
+        "sources_revenus": "Transferts",
+        "revenu_mensuel": "50 000 - 100 000 FCFA",
+        "depense_lourde_1": "Logement",
+        "depense_lourde_2": "Éducation",
+        "depense_lourde_3": "Communication",
+        "defis_quotidiens": [
+            "Accès à l'eau",
+            "Électricité",
+            "Éducation",
+            "Emploi",
+            "Assainissement"
+        ],
+        "services_manquants": "Banque",
+        "lieux_achat": [
+            "Marché",
+            "Boutique",
+            "Internet"
+        ],
+        "produits_utilises": [
+            "Alimentation",
+            "Transport",
+            "Soins"
+        ],
+        "produits_moins_cher": "Transport",
+        "changement_priorite": "Numérique",
+        "nouveaux_services": [
+            "Transport public",
+            "Marché nocturne"
+        ],
+        "pret_a_payer": "Oui",
+        "secteur_opportunite_1": "Tourisme",
+        "secteur_opportunite_2": "Tourisme",
+        "obstacles_entrepreneuriat": [
+            "Manque de formation",
+            "Fiscalité"
+        ],
+        "idees_projets": "création de  contenu",
+        "date_soumission": "2026-03-31 11:36:53",
+        "id_reponse": "RESP_1774971414268_pwvsm5gbx",
+        "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/146.0.0.0 Safari\/537.36 Edg\/146.0.0.0",
+        "language": "fr",
+        "screen_size": "1366x768",
+        "ip_address": "41.216.53.218"
+    }
+]
